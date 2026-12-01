@@ -1,0 +1,13 @@
+Luneta - app para celular (PWA)
+O nome Luneta lembra a luneta com que Galileu Galilei observou o ceu em 1609 e 1610.
+Professor Dr. Pedro Sergio Rosa - ICT/CPS-Fatec-Tatui/SP
+
+Esta pasta e um app web instalavel: pode ir para qualquer hospedagem gratuita com https.
+Exemplo com GitHub Pages:
+ 1. Crie um repositorio publico no GitHub (ex.: luneta).
+ 2. Envie TODOS os arquivos desta pasta para a raiz do repositorio (botao "Add file > Upload files").
+ 3. Em Settings > Pages, escolha "Deploy from a branch", branch main, pasta / (root), e salve.
+ 4. Em 1 ou 2 minutos o endereco aparece la (ex.: https://SEU-USUARIO.github.io/luneta/).
+No celular, abra o endereco e use "Instalar app" (Chrome/Android) ou
+Compartilhar > "Adicionar a Tela de Inicio" (Safari/iPhone). Depois da primeira abertura funciona sem internet.
+Para atualizar: substitua o index.html e mude o nome do cache em sw.js (planetario-ictcps-v9 -> v10).
